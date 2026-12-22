@@ -1,3 +1,3 @@
-# JustTalk Privacy Policy
+# Rynk Privacy Policy
 
-Public privacy policy for the JustTalk Android application (`phone.justtalk`).
+Public privacy policy for the Rynk Android application (`phone.justtalk`, formerly JustTalk).
